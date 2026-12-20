@@ -13,21 +13,22 @@ footer{margin-top:3rem;font-size:.9rem;color:#7b8794}
 <body>
 <p><a href="index.html">Home Central</a></p>
 <h1>Privacy policy and terms of use</h1>
-<p>Effective 20 December 2026.</p>
+<p>Effective 20 December 2026. Updated the same day to add permission to change events on calendars you own; the first version allowed read-only access.</p>
 
 <h2>Who this applies to</h2>
 <p>Home Central is a private, non-commercial wall calendar used by one household. It runs on equipment in that home. These terms cover the household members who connect a Google account to it.</p>
 
 <h2>What Google data Home Central reads</h2>
-<p>When you connect your Google account, you grant two read-only permissions:</p>
+<p>When you connect your Google account, you grant two read-only permissions and one permission to change events on calendars you own:</p>
 <ul>
 <li><code>calendar.calendarlist.readonly</code>: the list of calendars you subscribe to, with their names and colours.</li>
 <li><code>calendar.events.readonly</code>: events on those calendars. Home Central keeps the title, start and end time, time zone, location, recurrence and whether an event was cancelled. It does not keep descriptions, attendees or attachments.</li>
+<li><code>calendar.events.owned</code>: create, change and delete events on calendars you own. Home Central uses it only when someone in the household adds, edits or deletes an event on the wall display, and only on calendars the person who set up Home Central has enabled for this on the hub. A note typed on the display is sent to Google as the event description; Home Central does not read descriptions back or keep them.</li>
 </ul>
-<p>Home Central cannot create, change or delete calendars or events. It does not read your email, contacts, files or any other Google data.</p>
+<p>Home Central never changes events on calendars you do not own, never creates, changes or deletes calendars themselves, and never changes sharing settings. It does not read your email, contacts, files or any other Google data. Events created on the wall display are not copied to Google unless the person creating them chooses a Google calendar.</p>
 
 <h2>How the data is used</h2>
-<p>The data is used only to show your events on the household's wall display, in the views and filters you choose there.</p>
+<p>The data is used only to show your events on the household's wall display, in the views and filters you choose there, and to make the event changes requested on that display.</p>
 
 <h2>Where the data is stored</h2>
 <p>Your calendar data and the access token Google issues are stored only on the hub, a small computer inside the household. The wall display keeps a copy of the events it shows. The data does not go to any other server or cloud service run by Home Central. There are no analytics, advertising or tracking.</p>
@@ -44,7 +45,10 @@ footer{margin-top:3rem;font-size:.9rem;color:#7b8794}
 <p>Home Central is provided as is, for the household's own use, without warranty of any kind. Always check your Google Calendar for important appointments. Home Central may change or stop at any time.</p>
 
 <h2>Changes and contact</h2>
-<p>If Home Central ever asks for more access, for example to add events from the wall display, this page will be updated first and you will be asked to approve the new permission in Google. For questions, contact the person in your household who set up Home Central.</p>
+<p>If Home Central ever asks for more access, this page will be updated first and you will be asked to approve the new permission in Google. You can decline the permission to change events and keep read-only access. For questions, contact the person in your household who set up Home Central.</p>
+<footer>Home Central</footer>
+</body>
+</html>
 <footer>Home Central</footer>
 </body>
 </html>
